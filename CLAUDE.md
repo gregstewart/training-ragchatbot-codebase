@@ -112,3 +112,4 @@ On server startup (`@app.on_event("startup")`):
 - Loads all documents from `../docs`
 - Skips courses already in ChromaDB (checks existing titles)
 - Uses `clear_existing=False` to preserve existing data across restarts
+- always use uv instead of pip to run the server and update dependencies
