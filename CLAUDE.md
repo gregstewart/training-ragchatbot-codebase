@@ -113,3 +113,6 @@ On server startup (`@app.on_event("startup")`):
 - Skips courses already in ChromaDB (checks existing titles)
 - Uses `clear_existing=False` to preserve existing data across restarts
 - always use uv instead of pip to run the server and update dependencies
+- Code should use American English spelling (e.g., "color", "initialize"). All
+  documentation files (*.md, docstrings, comments) should use British English spelling (e.g., 
+  "colour", "initialise").
